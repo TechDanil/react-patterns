@@ -83,3 +83,25 @@ View → events (click, input) → Controller → updates Model → Model notifi
 ### Data Flow
 
 View → callback → Presenter → works with Model → Presenter updates → View
+
+## 📌 Composite Pattern
+
+**Composite** is a structural pattern that lets you treat individual objects and groups of objects uniformly
+
+### In React, this maps naturally to component trees:
+
+- Leaf components → simple components with no children.
+
+- Composite components → components that can contain other components (children).
+
+✅ Why use it
+
+- Allows building nested structures like trees, menus, folders, or comments.
+- Lets you render single items and groups in the same way.
+- Makes UI flexible and extensible without changing existing components.
+
+❌ When NOT to use it
+
+- Your data or UI is flat (no nesting).
+- You don’t need uniform treatment of single items and groups.
+- Overly complex for small apps — unnecessary abstraction.
