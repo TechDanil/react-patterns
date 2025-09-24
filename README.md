@@ -105,3 +105,26 @@ View → callback → Presenter → works with Model → Presenter updates → V
 - Your data or UI is flat (no nesting).
 - You don’t need uniform treatment of single items and groups.
 - Overly complex for small apps — unnecessary abstraction.
+
+## 📌 Facade Pattern
+
+Facade is waiter between UI and backend. It keeps your React code clean and makes your life easier when backend changes
+
+✅ Why use Facade?
+
+- Less mess → Your React components don’t know about URLs or fetch.
+- Easy to change → If backend changes, you only update the Facade, not every component.
+- Cleaner code.
+
+🎯 When to use it?
+
+- Your app is getting bigger (more than a few API calls).
+- You want one clean place to handle all requests.
+- You don’t want to repeat fetch("https://...") in every component.
+
+❌ When NOT to Use Facade
+
+- Tiny apps / prototypes.
+- When you don’t have a subsystem to hide.
+- When performance matters and extra layers add overhead.
+- When you actually need full control.
